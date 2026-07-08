@@ -1,0 +1,8 @@
+# For PATH A (ONNX from MATLAB export)
+onnxruntime-gpu>=1.17.0
+numpy>=1.24.0
+
+# For PATH B (PyTorch retrain)
+# Install PyTorch separately with CUDA support:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+numpy>=1.24.0

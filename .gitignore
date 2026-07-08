@@ -1,0 +1,26 @@
+# Compiled binaries
+*.o
+*.obj
+*.exe
+cpp/classifier_cpu
+cuda/classifier
+cuda/bel_classifier
+
+# Datasets & large media (regenerate via matlab/signal_generation/)
+*.mat
+*.wav
+
+# MATLAB auto-generated code
+codegen/
+*.asv
+*.autosave
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
